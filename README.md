@@ -39,7 +39,6 @@ Research project investigating how memory traversal schedules and cache locality
 │   └── cache_miss_rate_scaling.svg # 4-32 KiB capacity scaling chart
 ├── tests/
 │   └── test_algorithms.py       # Unit & integration test suite
-├── SE2104_G2_FinalReport_SU26/  # LaTeX source, compiled PDF, slides, and AI audit logs
 ├── Makefile
 └── requirements.txt
 ```
