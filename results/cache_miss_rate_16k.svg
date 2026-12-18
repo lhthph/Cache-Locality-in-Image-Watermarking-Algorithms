@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="600" y="44" font-family="Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#1a1a1a">Cache Miss Rate Comparison at 16 KiB Direct-Mapped Cache</text>
+<text x="600" y="72" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#555555">512 x 512 grayscale image, 4-byte elements, 64-byte cache lines</text>
+<line x1="105" y1="585.0" x2="1140" y2="585.0" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="91" y="590.0" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#333333">0%</text>
+<line x1="105" y1="505.0" x2="1140" y2="505.0" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="91" y="510.0" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#333333">10%</text>
+<line x1="105" y1="425.0" x2="1140" y2="425.0" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="91" y="430.0" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#333333">20%</text>
+<line x1="105" y1="345.0" x2="1140" y2="345.0" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="91" y="350.0" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#333333">30%</text>
+<line x1="105" y1="265.0" x2="1140" y2="265.0" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="91" y="270.0" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#333333">40%</text>
+<line x1="105" y1="185.0" x2="1140" y2="185.0" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="91" y="190.0" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#333333">50%</text>
+<line x1="105" y1="105.0" x2="1140" y2="105.0" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="91" y="110.0" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#333333">60%</text>
+<line x1="105" y1="585" x2="1140" y2="585" stroke="#222222" stroke-width="2"/>
+<line x1="105" y1="105" x2="105" y2="585" stroke="#222222" stroke-width="2"/>
+<text x="34" y="345.0" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" transform="rotate(-90 34 345.0)" fill="#1a1a1a">Cache Miss Rate (%)</text>
+<rect x="142.9" y="560.0" width="96.6" height="25.0" rx="3" fill="#2b5c8f"/>
+<text x="191.2" y="550.0" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1a1a1a">3.12%</text>
+<text x="191.2" y="613" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#1a1a1a">Raster LSB</text>
+<rect x="315.4" y="560.0" width="96.6" height="25.0" rx="3" fill="#4e79a7"/>
+<text x="363.8" y="550.0" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1a1a1a">3.12%</text>
+<text x="363.8" y="613" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#1a1a1a">DCT 8x8 Seq</text>
+<rect x="487.9" y="535.5" width="96.6" height="49.5" rx="3" fill="#f28e2b"/>
+<text x="536.2" y="525.5" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1a1a1a">6.19%</text>
+<text x="536.2" y="613" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#1a1a1a">DCT 8x8 Rand</text>
+<rect x="660.5" y="148.7" width="96.6" height="436.3" rx="3" fill="#e15759"/>
+<text x="708.8" y="138.7" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1a1a1a">54.54%</text>
+<text x="708.8" y="613" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#1a1a1a">Row-Col DWT</text>
+<rect x="833.0" y="568.9" width="96.6" height="16.1" rx="3" fill="#59a14f"/>
+<text x="881.2" y="558.9" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1a1a1a">2.01%</text>
+<text x="881.2" y="613" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#1a1a1a">Tiled 32x32 DWT</text>
+<rect x="1005.5" y="571.5" width="96.6" height="13.5" rx="3" fill="#76b7b2"/>
+<text x="1053.8" y="561.5" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1a1a1a">1.68%</text>
+<text x="1053.8" y="613" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#1a1a1a">Tile-SVD 32x32</text>
+<text x="600" y="676" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#555555">Lower miss rate indicates stronger cache locality (Tile-SVD = 1.68%, Tiled DWT = 2.01% vs Row-Col DWT = 54.54%).</text>
+</svg>

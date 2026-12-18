@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="600" y="42" font-family="Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#1a1a1a">Cache Miss Rate Scaling Across L1 Cache Capacities (4-32 KiB)</text>
+<text x="600" y="70" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#555555">Direct-mapped cache, 512 x 512 grayscale image, 64-byte lines</text>
+<line x1="105" y1="600.0" x2="920" y2="600.0" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="91" y="605.0" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#333333">0%</text>
+<line x1="105" y1="517.5" x2="920" y2="517.5" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="91" y="522.5" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#333333">10%</text>
+<line x1="105" y1="435.0" x2="920" y2="435.0" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="91" y="440.0" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#333333">20%</text>
+<line x1="105" y1="352.5" x2="920" y2="352.5" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="91" y="357.5" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#333333">30%</text>
+<line x1="105" y1="270.0" x2="920" y2="270.0" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="91" y="275.0" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#333333">40%</text>
+<line x1="105" y1="187.5" x2="920" y2="187.5" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="91" y="192.5" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#333333">50%</text>
+<line x1="105" y1="105.0" x2="920" y2="105.0" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="91" y="110.0" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#333333">60%</text>
+<line x1="105.0" y1="105" x2="105.0" y2="600" stroke="#f0f2f5" stroke-width="1.2"/>
+<text x="105.0" y="628" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#1a1a1a">4 KiB</text>
+<line x1="376.7" y1="105" x2="376.7" y2="600" stroke="#f0f2f5" stroke-width="1.2"/>
+<text x="376.7" y="628" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#1a1a1a">8 KiB</text>
+<line x1="648.3" y1="105" x2="648.3" y2="600" stroke="#f0f2f5" stroke-width="1.2"/>
+<text x="648.3" y="628" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#1a1a1a">16 KiB</text>
+<line x1="920.0" y1="105" x2="920.0" y2="600" stroke="#f0f2f5" stroke-width="1.2"/>
+<text x="920.0" y="628" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#1a1a1a">32 KiB</text>
+<line x1="105" y1="600" x2="920" y2="600" stroke="#222222" stroke-width="2"/>
+<line x1="105" y1="105" x2="105" y2="600" stroke="#222222" stroke-width="2"/>
+<text x="34" y="352.5" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" transform="rotate(-90 34 352.5)" fill="#1a1a1a">Cache Miss Rate (%)</text>
+<text x="512.5" y="658" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1a1a1a">Cache Capacity</text>
+<polyline fill="none" stroke="#2b5c8f" stroke-width="3.2" points="105.0,574.2 376.7,574.2 648.3,574.2 920.0,574.2"/>
+<circle cx="105.0" cy="574.2" r="5.5" fill="#2b5c8f" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="376.7" cy="574.2" r="5.5" fill="#2b5c8f" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="648.3" cy="574.2" r="5.5" fill="#2b5c8f" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="920.0" cy="574.2" r="5.5" fill="#2b5c8f" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="948" y1="135" x2="978" y2="135" stroke="#2b5c8f" stroke-width="3.5"/>
+<circle cx="963" cy="135" r="5" fill="#2b5c8f"/>
+<text x="988" y="140" font-family="Arial, sans-serif" font-size="15" fill="#1a1a1a">Raster LSB</text>
+<polyline fill="none" stroke="#4e79a7" stroke-width="3.2" points="105.0,496.9 376.7,496.9 648.3,574.2 920.0,574.2"/>
+<circle cx="105.0" cy="496.9" r="5.5" fill="#4e79a7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="376.7" cy="496.9" r="5.5" fill="#4e79a7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="648.3" cy="574.2" r="5.5" fill="#4e79a7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="920.0" cy="574.2" r="5.5" fill="#4e79a7" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="948" y1="177" x2="978" y2="177" stroke="#4e79a7" stroke-width="3.5"/>
+<circle cx="963" cy="177" r="5" fill="#4e79a7"/>
+<text x="988" y="182" font-family="Arial, sans-serif" font-size="15" fill="#1a1a1a">DCT 8x8 Seq</text>
+<polyline fill="none" stroke="#f28e2b" stroke-width="3.2" points="105.0,496.9 376.7,496.9 648.3,549.0 920.0,549.4"/>
+<circle cx="105.0" cy="496.9" r="5.5" fill="#f28e2b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="376.7" cy="496.9" r="5.5" fill="#f28e2b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="648.3" cy="549.0" r="5.5" fill="#f28e2b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="920.0" cy="549.4" r="5.5" fill="#f28e2b" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="948" y1="219" x2="978" y2="219" stroke="#f28e2b" stroke-width="3.5"/>
+<circle cx="963" cy="219" r="5" fill="#f28e2b"/>
+<text x="988" y="224" font-family="Arial, sans-serif" font-size="15" fill="#1a1a1a">DCT 8x8 Rand</text>
+<polyline fill="none" stroke="#e15759" stroke-width="3.2" points="105.0,150.0 376.7,150.0 648.3,150.0 920.0,150.0"/>
+<circle cx="105.0" cy="150.0" r="5.5" fill="#e15759" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="376.7" cy="150.0" r="5.5" fill="#e15759" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="648.3" cy="150.0" r="5.5" fill="#e15759" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="920.0" cy="150.0" r="5.5" fill="#e15759" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="948" y1="261" x2="978" y2="261" stroke="#e15759" stroke-width="3.5"/>
+<circle cx="963" cy="261" r="5" fill="#e15759"/>
+<text x="988" y="266" font-family="Arial, sans-serif" font-size="15" fill="#1a1a1a">Row-Col DWT</text>
+<polyline fill="none" stroke="#59a14f" stroke-width="3.2" points="105.0,270.9 376.7,581.8 648.3,583.4 920.0,584.6"/>
+<circle cx="105.0" cy="270.9" r="5.5" fill="#59a14f" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="376.7" cy="581.8" r="5.5" fill="#59a14f" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="648.3" cy="583.4" r="5.5" fill="#59a14f" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="920.0" cy="584.6" r="5.5" fill="#59a14f" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="948" y1="303" x2="978" y2="303" stroke="#59a14f" stroke-width="3.5"/>
+<circle cx="963" cy="303" r="5" fill="#59a14f"/>
+<text x="988" y="308" font-family="Arial, sans-serif" font-size="15" fill="#1a1a1a">Tiled 32x32 DWT</text>
+<polyline fill="none" stroke="#76b7b2" stroke-width="3.2" points="105.0,578.7 376.7,583.6 648.3,586.1 920.0,587.5"/>
+<circle cx="105.0" cy="578.7" r="5.5" fill="#76b7b2" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="376.7" cy="583.6" r="5.5" fill="#76b7b2" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="648.3" cy="586.1" r="5.5" fill="#76b7b2" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="920.0" cy="587.5" r="5.5" fill="#76b7b2" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="948" y1="345" x2="978" y2="345" stroke="#76b7b2" stroke-width="3.5"/>
+<circle cx="963" cy="345" r="5" fill="#76b7b2"/>
+<text x="988" y="350" font-family="Arial, sans-serif" font-size="15" fill="#1a1a1a">Tile-SVD 32x32</text>
+</svg>

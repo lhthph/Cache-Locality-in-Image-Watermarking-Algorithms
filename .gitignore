@@ -1,0 +1,28 @@
+# Legacy submission / raw workspace files excluded from GitHub release
+RBL/
+SE2104_G2_FinalReport_SU26.zip
+~$*
+
+# Build artifacts & compiled binaries
+*.exe
+*.o
+*.out
+simulator/cache_sim
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Generated experiment image outputs
+results/outputs/
+
+# Editor / OS clutter
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Report
+SE2104_G2_FinalReport_SU26/
